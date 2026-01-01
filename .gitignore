@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Model checkpoints (too large for GitHub)
+checkpoints/
+*.pth
+*.pt
+*.pkl
+*.h5
+*.ckpt
+
+# Data (if too large)
+# data/images/
+# data/*.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/
